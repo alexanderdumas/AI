@@ -13,6 +13,7 @@
 - CPU SIMD 优化与性能测试
 
 ## 最新文章
+- [mini-sglang 推理之 Overlap 执行机制初探](mini-sglang-overlap.md)
 - [AI Agent 确定性技术初步理解](ai_agent_first.md)
 - [nano-vllm 的 KV Cache 分页内存管理机制](nanno-vllm-kvcache-manager.md)
 - [BPE 分词算法机制剖析](bpe_qwen_llamacpp.md)
