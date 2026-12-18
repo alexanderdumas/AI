@@ -12,14 +12,14 @@
 - 边缘计算与端侧 AI
 
 ## 最新文章
-- [PaddleOCR 基于 Paddle Inference 本地原生高性能 C++ 推理](paddleocr_paddlepaddle.md)
 - [mini-sglang 推理之 Overlap 执行机制初探](mini-sglang-overlap.md)
 - [nano-vllm 的 KV Cache 分页内存管理机制](nanno-vllm-kvcache-manager.md)
 - [BPE 分词算法机制剖析](bpe_qwen_llamacpp.md)
-- [OpenCL使用3种计算资源（CPU，核显，N卡GPU）处理YUV转RGB](openCL_yuv_bgr.md)
-- [RAG 关键词高速检索方法](rag_keyword_search.md)
 - [LLAMA.cpp 源码编译与 CUDA 环境搭建](llama.cpp-build.md)
 - [FAISS 源码编译与环境搭建](faiss-build.md)
+- [RAG 关键词高速检索方法](rag_keyword_search.md)
+- [PaddleOCR 基于 Paddle Inference 本地原生高性能 C++ 推理](paddleocr_paddlepaddle.md)
+- [OpenCL使用3种计算资源（CPU，核显，N卡GPU）处理YUV转RGB](openCL_yuv_bgr.md)
 - [基于KubeSphere部署redis集群](kube-redis-build.md)
 - [FastAPI 优雅运行同步阻塞函数](fastapi-event_loop.md)
 - [极轻量的 C++ epoll TCP 服务端示例](epoll_socket_simple.md)
