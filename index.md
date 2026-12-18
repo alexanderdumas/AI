@@ -7,9 +7,9 @@
 > &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;—— Albert Einstein，理论物理学家，1879–1955
 
 ## 技术领域
-- C++ 与 Linux 系统开发
 - AI 模型推理与工程部署
 - 边缘计算与端侧 AI
+- C++ 与 Linux 系统开发
 
 ## 最新文章
 - [mini-sglang 推理之 Overlap 执行机制初探](mini-sglang-overlap.md)
