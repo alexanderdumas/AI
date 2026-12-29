@@ -12,6 +12,7 @@
 - C++ 与 Linux 系统开发
 
 ## 最新文章
+- [Soft-RoCE 实现 RDMA 通信：从 KVM 环境搭建到通信验证](soft_roce_rdma.md)
 - [mini-sglang 推理之 Overlap 执行机制初探](mini-sglang-overlap.md)
 - [nano-vllm 的 KV Cache 分页内存管理机制](nanno-vllm-kvcache-manager.md)
 - [BPE 分词算法机制剖析](bpe_qwen_llamacpp.md)
