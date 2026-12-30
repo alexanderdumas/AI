@@ -18,6 +18,7 @@ ip -br addr
 ### 创建 Soft-RoCE 设备，将 RXE 绑定到以太网接口
 ```bash
 # enp1s0 通过ip -br addr命令显示的网卡名称
+# 通过以太网模拟一个rdma网卡rxe0
 sudo rdma link add rxe0 type rxe netdev enp1s0
 ```
 ### 验证输出
